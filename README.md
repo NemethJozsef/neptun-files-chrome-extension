@@ -1,10 +1,10 @@
-# Neptun GDE fájlkezelő
+# Neptun fájlkezelő
 
 [![Verzió](https://img.shields.io/github/v/release/NemethJozsef/neptun-files-chrome-extension?label=verzi%C3%B3)](https://github.com/NemethJozsef/neptun-files-chrome-extension/releases/latest)
 ![Chrome-bővítmény](https://img.shields.io/badge/Chrome-b%C5%91v%C3%ADtm%C3%A9ny-4285F4?logo=googlechrome&logoColor=white)
 [![MIT licenc](https://img.shields.io/github/license/NemethJozsef/neptun-files-chrome-extension)](LICENSE)
 
-Chrome böngészőbővítmény, amivel a GDE Neptun dokumentumait tárgyanként, áttekinthető fájllistában láthatod, és a fájlok letöltése is működik.
+Chrome böngészőbővítmény, amivel a GDE Neptun dokumentumait tárgyanként, áttekinthető fájllistában láthatod, és a fájlok letöltése is működik :)
 
 ![Neptun fájlkezelő](docs/images/neptun-file-browser.png)
 
@@ -27,4 +27,4 @@ Jelentkezz be a **GDE neptun** oldalon, majd kattints a **Fájlkezelő** gombra.
 
 <img src="docs/images/neptun-fajlkezelo-gomb.png" alt="Fájlkezelő gomb a Neptunban" width="155">
 
-A bővítmény nem hivatalos, csak a `neptun.gde.hu` oldalon működik, és nem használ külső szervert.
+A bővítmény nem hivatalos, csak a `neptun.gde.hu` oldalon működik, nem használ külső szervert vagy adatot.
