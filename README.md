@@ -11,15 +11,13 @@ Chrome böngészőbővítmény, amivel a GDE Neptun dokumentumait tárgyanként,
 
    <img src="docs/images/chrome-bovitmenyek-menu.png" alt="Bővítmények kezelése menüpont" width="600">
 
-3. Kapcsold be a **Fejlesztői módot**, majd válaszd a **Kicsomagolt elemek betöltése** lehetőséget.
-
-   ![Fejlesztői mód és a kicsomagolt bővítmény betöltése](docs/images/chrome-fejlesztoi-mod.png)
+3. Kapcsold be a **Fejlesztői módot** jobb legfelül, majd válaszd a **Kicsomagolt elemek betöltése** lehetőséget a képernyő bal oldalán.
 
 4. Add meg a letöltött projekt `dist` mappáját.
 
 ## Használat
 
-Jelentkezz be a [GDE Neptunba](https://neptun.gde.hu/hallgato/), majd kattints a **Fájlkezelő** gombra.
+Jelentkezz be a **GDE neptun** oldalon, majd kattints a **Fájlkezelő** gombra.
 
 <img src="docs/images/neptun-fajlkezelo-gomb.png" alt="Fájlkezelő gomb a Neptunban" width="155">
 
