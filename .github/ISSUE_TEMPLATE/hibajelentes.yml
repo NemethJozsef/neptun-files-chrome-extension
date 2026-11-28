@@ -1,0 +1,29 @@
+name: Hibajelentés
+description: Ha valami nem működik.
+title: "[Hiba] "
+body:
+  - type: textarea
+    id: hiba
+    attributes:
+      label: Mi a hiba?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: rendszer
+    attributes:
+      label: Rendszer
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: adatvedelem
+    attributes:
+      label: Adatvédelem
+      options:
+        - label: Nem küldök jelszót, tokent vagy személyes adatot.
+          required: true
