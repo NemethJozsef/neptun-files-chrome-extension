@@ -6,7 +6,7 @@ Chrome böngészőbővítmény, amivel a GDE Neptun dokumentumait tárgyanként,
 
 ## Telepítés
 
-1. Töltsd le és csomagold ki a repót.
+1. Nyisd meg a [legfrissebb kiadást](https://github.com/NemethJozsef/neptun-gde-file-browser/releases/latest), töltsd le a `neptun-gde-file-browser` ZIP-fájlt, majd csomagold ki.
 2. Nyisd meg a Chrome-ban a **Bővítmények kezelése** oldalt.
 
    <img src="docs/images/chrome-bovitmenyek-menu.png" alt="Bővítmények kezelése menüpont" width="600">
