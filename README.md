@@ -17,8 +17,6 @@ Chrome böngészőbővítmény, amivel a GDE Neptun dokumentumait tárgyanként,
 
 4. Add meg a letöltött projekt `dist` mappáját.
 
-   <img src="docs/images/neptun-bovitmeny-telepitve.png" alt="A telepített Neptun fájlkezelő bővítmény" width="410">
-
 ## Használat
 
 Jelentkezz be a [GDE Neptunba](https://neptun.gde.hu/hallgato/), majd kattints a **Fájlkezelő** gombra.
