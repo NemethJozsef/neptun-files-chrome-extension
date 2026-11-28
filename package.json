@@ -1,5 +1,5 @@
 {
-  "name": "neptun-file-browser-extension",
+  "name": "neptun-files-chrome-extension",
   "private": true,
   "version": "0.1.1",
   "type": "module",
