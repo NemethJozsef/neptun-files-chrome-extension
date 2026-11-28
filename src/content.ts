@@ -1,4 +1,5 @@
 import { sendRuntimeMessageSafely } from "./contentMessaging";
+import { shouldShowLauncher } from "./contentVisibility";
 
 const HOST_ID = "neptun-file-browser-launcher";
 
@@ -52,5 +53,24 @@ function mountLauncher(): void {
   document.body.appendChild(host);
 }
 
-mountLauncher();
-new MutationObserver(mountLauncher).observe(document.documentElement, { childList: true, subtree: true });
+function currentAccessToken(): string | null {
+  try {
+    return window.sessionStorage.getItem("access_token");
+  } catch {
+    return null;
+  }
+}
+
+function syncLauncher(): void {
+  if (!shouldShowLauncher(window.location.href, currentAccessToken())) {
+    document.getElementById(HOST_ID)?.remove();
+    return;
+  }
+  mountLauncher();
+}
+
+syncLauncher();
+new MutationObserver(syncLauncher).observe(document.documentElement, { childList: true, subtree: true });
+window.addEventListener("pageshow", syncLauncher);
+window.addEventListener("popstate", syncLauncher);
+window.addEventListener("hashchange", syncLauncher);
