@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Neptun fájlkezelő",
+  "description": "A bejelentkezett Neptun-kurzusok dokumentumait fájlkezelő nézetben mutatja.",
+  "version": "0.1.0",
+  "permissions": ["scripting", "tabs", "downloads"],
+  "host_permissions": ["https://neptun.gde.hu/*"],
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Neptun fájlkezelő megnyitása"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://neptun.gde.hu/hallgato/*"],
+      "js": ["assets/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
