@@ -17,6 +17,8 @@ Chrome böngészőbővítmény, amivel a GDE Neptun dokumentumait tárgyanként,
 
 3. Kapcsold be a **Fejlesztői módot** jobb legfelül, majd válaszd a **Kicsomagolt elemek betöltése** lehetőséget a képernyő bal oldalán.
 
+   <img src="docs/images/chrome-fejlesztoi-mod.png" alt="Fejlesztői mód és Kicsomagolt elemek betöltése" width="850">
+
 4. Add meg a letöltött projekt `dist` mappáját.
 
 ## Használat
